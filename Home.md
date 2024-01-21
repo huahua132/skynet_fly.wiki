@@ -1,5 +1,6 @@
 
-![skynet_fly](https://github.com/huahua132/skynet_fly/assets/41766775/f6f55f93-b54c-4ff8-8f7a-8154d7bef6ba)
+![skynet_fly(1)](https://github.com/huahua132/skynet_fly/assets/41766775/98633a2d-6e52-4cc7-aaaf-c82b77b41e49)
+
 
 Welcome to the skynet_fly wiki!
 https://huahua132.github.io/
