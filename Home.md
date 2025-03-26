@@ -4,3 +4,5 @@
 
 Welcome to the skynet_fly wiki!
 https://huahua132.github.io/
+
+[文档](https://huahua132.github.io/2023/02/25/skynet_fly_word/word_2/A_home/)
